@@ -62,7 +62,7 @@ try {
       @Override
       public void execute(Block b) { return; } // Block were broken not by player
       
-   })
+   });
 } catch(LuckyBlockNotLoadedException e) {
    // LuckyBlock wasnt loaded
 }
