@@ -40,9 +40,12 @@ if(LuckyBlockType.COLOR.get() != null) {
 My main API factory take place at `me.DenBeKKer.ntdLuckyBlock.api.LuckyBlockAPI` and have next methods:
 * `LuckyDrop loadDrop(String)` - System method for loading `LuckyDrop` from config string **[Since 2.1.0]**
 * _@Deprecated_ `LuckyItem loadItem(String)` - System method for loading `LuckyItem` from config string **[Until 2.1.0]**
-* `void addLuckyDrop(LuckyBlockType type, LuckyDrop drop) throws LuckyBlockNotLoadedException` - Add custom `LuckyDrop` to `LuckyBlock` by type **[Since 2.1.2]**
-* `void addLuckyDrop(LuckyBlockType type, Collection<LuckyDrop> drop) throws LuckyBlockNotLoadedException` - Add custom <`LuckyDrop`> to `LuckyBlock` **[Since 2.1.2]**
-* `void placeLuckyBlock(Block b, LuckyBlockType type) throws LuckyBlockNotLoadedException` - Place LuckyBlock at block by type **[Since 1.1]**
-* `boolean isLuckyBlock(Block b)` - Check if target block is LuckyBlock. **If luckyblock not loaded, but placed this will return true [Since 1.1]**
+* `void addLuckyDrop(LuckyBlockType, LuckyDrop) throws LuckyBlockNotLoadedException` - Add custom `LuckyDrop` to `LuckyBlock` by type **[Since 2.1.2]**
+* `void addLuckyDrop(LuckyBlockType, Collection<LuckyDrop>) throws LuckyBlockNotLoadedException` - Add custom <`LuckyDrop`> to `LuckyBlock` **[Since 2.1.2]**
+* `void placeLuckyBlock(Block, LuckyBlockType) throws LuckyBlockNotLoadedException` - Place LuckyBlock at block by type **[Since 1.1]**
+* `boolean isLuckyBlock(Block)` - Check if target block is LuckyBlock. **If luckyblock not loaded, but placed this will return true [Since 1.1]**
+* `void breakLuckyBlock0(Block, boolean)` - Break LuckyBlock, but not by player. Boolean param will prevent this action from cancelling
+* `void breakLuckyBlock(Block, Player, boolean, boolean)` - Break LuckyBlock by player, first boolean param false will break LuckyBlock without dropping luckyitems or performing any action (So you can use breakLuckyBlock(Block, null, false, true) for removeing LuckyBlock without drop) and second boolean param will prevent this action from cancelling
+
 
 
