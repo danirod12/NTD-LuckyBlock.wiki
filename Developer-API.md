@@ -10,6 +10,6 @@ You can get build number from main class `me.DenBeKKer.ntdLuckyBlock.LBMain`, im
 Example:
 `
 if(LBMain.getBuild() < 35) {
-> getLogger().log(Level.SEVERE, "You must use plugin version 2.1.0 (build 35) or higher");
+    getLogger().log(Level.SEVERE, "You must use plugin version 2.1.0 (build 35) or higher");
 }
 `
