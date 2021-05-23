@@ -1,11 +1,11 @@
 ## Content
-* Check build version
-* LuckyBlockTypes
-* Main API factory
-* LuckyDrop
+* [Check build version](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#getting-started)
+* [LuckyBlockTypes](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckyblocktypes)
+* [Main API factory](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckyblockapi)
+* [LuckyDrop](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckyblockapi)
 * LuckyBlockBreakEvent
 
-## Getting started
+## Check plugin version
 
 I change the API sometimes. Last big update was at **2.1.0 version**, _build 35_.
 So i suggest you to check plugin build before make your plugin that use my API.
