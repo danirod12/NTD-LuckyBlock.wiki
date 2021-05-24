@@ -3,7 +3,7 @@
 * [LuckyBlockTypes](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckyblocktypes)
 * [Main API factory](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckyblockapi)
 * [LuckyDrop](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckyblockapi)
-* LuckyBlockBreakEvent
+* [LuckyBlockBreakEvent](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckyblockbreakevent)
 
 ## Check plugin version
 
@@ -49,7 +49,9 @@ My main API factory take place at `me.DenBeKKer.ntdLuckyBlock.api.LuckyBlockAPI`
 * `void breakLuckyBlock(Block, Player, boolean, boolean)` - Break LuckyBlock by player, first boolean param false will break LuckyBlock without dropping luckyitems or performing any action (So you can use breakLuckyBlock(Block, null, false, true) for removeing LuckyBlock without drop) and second boolean param will prevent this action from cancelling
 
 ## LuckyDrop
-You can create your own `LuckyDrop` by `implementing LuckyDrop`. I will show example (Send custom message to player when he break block and do nothing if block were broken not by player. We will add this feature to ORANGE block)
+* You can create your own `LuckyDrop` by `implementing LuckyDrop`. I will show example (Send custom message to player when he break block and do nothing if block were broken not by player. We will add this feature to ORANGE block)
+
+One item:
 ```
 try {
    LuckyBlockAPI.addLuckyDrop(LuckyBlockType.ORANGE, new LuckyDrop() {
@@ -68,5 +70,78 @@ try {
 }
 ```
 
+Multiply items (We will place bedrock and send message):
+```
+try {
+   LuckyBlockAPI.addLuckyDrop(LuckyBlockType.ORANGE, Arrays.asList(new LuckyDrop() {
+      
+      @Override
+      public void execute(Block b, Player target) {
+         target.sendMessage("Hello! This is an example of using my API!");
+      }
+      
+      @Override
+      public void execute(Block b) { return; } // Block were broken not by player
+      
+   }, new LuckyDrop() {
+      
+      @Override
+      public void execute(Block b, Player target) {
+         b.setType(Material.BEDROCK);
+      }
+      
+      @Override
+      public void execute(Block b) { return; } // Block were broken not by player
+      
+   }));
+} catch(LuckyBlockNotLoadedException e) {
+   // LuckyBlock wasnt loaded
+}
+```
+
+* Also you can use build in classes for creating luckydrop (`CommandDrop`, `ConsoleDrop`, `EntityDrop`, `ItemDrop`, `LuckyItemDrop`, `MessageDrop`, `DiamondColumnSpecial`, `LightningSpecial`, `PigSpecial`, `WaterBucketSpecial` and other). They take place at `me.DenBeKKer.ntdLuckyBlock.variables.drop` and `me.DenBeKKer.ntdLuckyBlock.variables.drop.special`.
+
+Example using build in classes:
+```
+LuckyDrop drop1 = new  MessageDrop("Hey, %player%, you are the best!");
+LuckyDrop drop2 = new  WaterBucketSpecial(56); // Height here
+```
 
 
+* Using `LuckyDrop` instance for your own drop _class_. Example (Legal `MessageDrop` class):
+```
+package me.DenBeKKer.ntdLuckyBlock.variables.drop;
+
+import org.bukkit.block.Block;
+import org.bukkit.entity.Player;
+
+import me.DenBeKKer.ntdLuckyBlock.variables.LuckyDrop;
+
+public class MessageDrop implements LuckyDrop {
+   
+   private String cmd;
+   
+   public MessageDrop(String message) {
+      this.cmd = message.replace("&", "\u00a7");
+   }
+   
+   @Override
+   public void execute(Block b, Player target) {
+      target.sendMessage(cmd.replace("%player%", target.getName()));
+   }
+   
+   @Override
+   public void execute(Block b) { return; }
+   
+}
+```
+
+## LuckyBlockBreakEvent
+My plugin have custom event `me.DenBeKKer.ntdLuckyBlock.api.LuckyBlockBreakEvent` with some methods:
+* `getBlock()` - will return `Block` that were broken
+* `isTargetable()` - **[Important]** check if block were broken by player. So if this return _false_, `getPlayer()` will return _null_
+* `getPlayer()` - get target
+* `getLuckyBlock()` - get `LuckyBlock` class (Maybe you can compare it with `LuckyBlockType.COLOR.get()` using _equals_)
+* `setIgnoreCancelled()` - ignore cancelling
+* `isCancelled()` - check if event were cancelled or ignored by cancelling
+* `setCancelled()` - cancel event. You must provide boolean value. TRUE - cancelled
