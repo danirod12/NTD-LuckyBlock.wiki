@@ -19,6 +19,19 @@ if(LBMain.getBuild() < 35) {
    return;
 }
 ```
+Some updates examples (VERSION - BUILD):
+* 1.1 - 8
+* 1.2 - 13
+* 1.[3-5] - [16-18]
+* 1.[6-9] - [24-27]
+* 2.0.[0-2] - [28-30]
+* 2.0.[3-4] - [32-33]
+* 2.1.0 - 35
+* 2.1.1 - 36
+* Other - [click me](https://www.spigotmc.org/resources/luckyblock-ntd-1-8-1-16-api.92026/updates)
+
+Some buils were broken due to which I didn't release them
+You can check versions popularity [here, click](https://bstats.org/plugin/bukkit/ntdLuckyBlock/11218#pluginVersion)
 
 ## LuckyBlockTypes
 My plugin have enum `me.DenBeKKer.ntdLuckyBlock.LBMain.LuckyBlockType` with colors (`BLACK`, `BLUE`, `BROWN`, `CYAN`, `GRAY`, `GREEN`, `LIGHT_BLUE`, `LIGHT_GRAY`, `LIME`, `MAGENTA`, `ORANGE`, `PINK`, `PURPLE`, `RED`, `WHITE`, `YELLOW`).
