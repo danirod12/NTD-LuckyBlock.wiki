@@ -55,7 +55,7 @@ I will use [] for required arguments and <> for not required arguments. I will u
 LuckyDrop format will represent `TYPE : [argument] : <argument> : <<arguments>>`
 All arguments will be splited with ` : ` (With two spaces)
 
-## LuckyBlock types
+## LuckyDrop types
 The main logic part that you must understand. My plugin have 7 luckydrop types + 4 special drop types
 ### CommandDrop (`COMMAND`)
 * Arguments map: `[command]`
