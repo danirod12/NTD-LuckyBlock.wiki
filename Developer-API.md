@@ -1,9 +1,9 @@
 ## Content
-* [Check build version](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#getting-started)
-* [LuckyBlockTypes](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckyblocktypes)
-* [Main API factory](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckyblockapi)
-* [LuckyDrop](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckydrop)
-* [LuckyBlockBreakEvent](https://github.com/Official-DenBeKKer/ntdluckyblock/wiki/Developer-API#luckyblockbreakevent)
+* [Check build version](https://github.com/danirod12/ntdluckyblock/wiki/Developer-API#getting-started)
+* [LuckyBlockTypes](https://github.com/danirod12/ntdluckyblock/wiki/Developer-API#luckyblocktypes)
+* [Main API factory](https://github.com/danirod12/ntdluckyblock/wiki/Developer-API#luckyblockapi)
+* [LuckyDrop](https://github.com/danirod12/ntdluckyblock/wiki/Developer-API#luckydrop)
+* [LuckyBlockBreakEvent](https://github.com/danirod12/ntdluckyblock/wiki/Developer-API#luckyblockbreakevent)
 
 ## Check plugin version
 
