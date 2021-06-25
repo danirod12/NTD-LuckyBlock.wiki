@@ -1,5 +1,5 @@
 ## Content
-* [LuckyBlock custom texture]
+* [LuckyBlock custom texture](https://github.com/danirod12/NTD-LuckyBlock/wiki/LuckyBlock-configuration#luckyblock-custom-texture)
 * [LuckyBlock custom name & lore]
 * [LuckyBlock's shop & options]
 * [LuckyBlock animation]
