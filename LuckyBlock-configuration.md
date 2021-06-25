@@ -4,7 +4,7 @@
 * [LuckyBlock's shop & options](https://github.com/danirod12/NTD-LuckyBlock/wiki/LuckyBlock-configuration#luckyblock-shop-and-options)
 * [LuckyBlock animation](https://github.com/danirod12/NTD-LuckyBlock/wiki/LuckyBlock-configuration#luckyblock-animation)
 * [LuckyBlock drop format](https://github.com/danirod12/NTD-LuckyBlock/wiki/LuckyBlock-configuration#luckyblock-drop-format)
-* [LuckyDrop types](https://github.com/danirod12/NTD-LuckyBlock/wiki/LuckyBlock-configuration#luckyblock-drop-types)
+* [LuckyDrop types](https://github.com/danirod12/NTD-LuckyBlock/wiki/LuckyBlock-configuration#luckydrop-types)
 
 ## LuckyBlock custom texture
 You can set custom texture for my luckyblocks. By default luckyblocks have build-in textures that can be found [here](https://minecraft-heads.com/custom-heads/search?searchword=Lucky&author=Danirod_Gaming)
