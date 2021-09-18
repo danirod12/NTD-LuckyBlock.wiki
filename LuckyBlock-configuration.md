@@ -71,7 +71,7 @@ The main logic part that you must understand. My plugin have 7 luckydrop types +
 * Additional Information: You can find entity types [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
 ### ItemDrop (`ITEM`)
 * Arguments map: `[material] [amount] [data] <name> <<[enchantment] [level]>>`
-* Description example: `"ITEM : IRON_SWORD : 1 : 0"`, `"ITEM : IRON_SWORD : 1 : 0" : Iron sword : DAMAGE_ALL : 2`
+* Description example: `"ITEM : IRON_SWORD : 1 : 0"`, `"ITEM : IRON_SWORD : 1 : 0 : Iron sword : DAMAGE_ALL : 2"`
 * Additional Information: For 1.8 - 1.12 servers data will change multiblock types (Wool color (Example `WOOL : 1 : 14` - one red wool), stone type) and also tools corruption. For 1.13+ servers you must provide data "0" for all blocks and corruption amount for tools. 
 ### LuckyItemDrop (`LUCKY_BLOCK_ITEM`)
 * Arguments map: `[type] <amount>`
