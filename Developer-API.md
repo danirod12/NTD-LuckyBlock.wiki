@@ -7,7 +7,7 @@
 
 ## Check plugin version
 
-I change the API sometimes. Last big update was at **2.3.0 version**, _build 35_.
+I change the API sometimes. Last big update was at **2.3.0 version**, _build 55_.
 This wiki page is made for **2.1.0 version**, _build 35_. (In fact for free version there is no big changes, some methods marked as deprecated. But premium version is required a new API usage)
 
 So i suggest you to check plugin build before make your plugin that use my API.
