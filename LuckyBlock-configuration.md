@@ -78,7 +78,7 @@ The main logic part that you must understand. My plugin have 7 luckydrop types +
 * Description example: `"LUCKY_BLOCK_ITEM : BLUE : 2"`, `"LUCKY_BLOCK_ITEM : BLACK"`
 ### MessageDrop (`MESSAGE`)
 * Arguments map: `[message]`
-* Description example: `"Hello %player%!"`
+* Description example: `"MESSAGE : Hello %player%!"`
 * Additional Information: You can use `%player%` placeholder that will return player name if luckyblock broken by player
 ### SchematicDrop (`SCHEMATIC`)
 * Arguments map: `[file] [type]`
