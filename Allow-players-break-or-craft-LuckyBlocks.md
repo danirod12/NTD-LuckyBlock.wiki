@@ -9,15 +9,13 @@ Permission nodes for **LuckyBlock NTD free/premium**:
 * Break LuckyBlock permission - `luckyblock.break.color` (Example: `luckyblock.break.yellow`) or `luckyblock.break.*` for all colors
 * Craft permissions - `luckyblock.craft.color` (Example: `luckyblock.craft.blue`) for crafting (8 gold ingots & dye) and `luckyblock.dye.color` (Example: `luckyblock.dye.red`) for coloring (LuckyBlock & dye)
 * Commands permissions:
-  * `luckyblock.*` - all commands
-  * `luckyblock.use` - must be provided for any command
-  * `luckyblock.checkforupdates` - check for updates
-  * `luckyblock.support` - support
-  * `luckyblock.get` - get
-  * `luckyblock.reload` - reload
-  * `luckyblock.give` - give
-  * `luckyblock.lsit` - list
-  * `luckyblock.gui` - gui
-  * `luckyblock.gui.get` - get gui
+  * `luckyblock.command.*` - all commands
+  * `luckyblock.command.checkforupdates` - check for updates
+  * `luckyblock.command.support` - support
+  * `luckyblock.command.get` - get (`luckyblock.command.get.color`)
+  * `luckyblock.command.reload` - reload
+  * `luckyblock.command.give` - give (`luckyblock.command.give.color`)
+  * `luckyblock.command.list` - list
+  * `luckyblock.command.gui` - gui (`luckyblock.command.gui.give`, `luckyblock.command.gui.edit`)
 
 LuckPerms permission granting example for breaking pink luckyblock: `/lp group default permission set luckyblock.break.pink`
